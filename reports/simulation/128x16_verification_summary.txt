@@ -1,0 +1,29 @@
+﻿PARAMETERIZED SINGLE-PORT RAM
+FUNCTIONAL VERIFICATION SUMMARY
+
+Configuration:
+Address Width : 7 bits
+Data Width    : 16 bits
+Memory Depth  : 128 words
+Capacity      : 2048 bits
+
+Verification performed:
+
+1. Initialized all 128 memory locations through write transactions.
+2. Read back all 128 addresses.
+3. Compared actual read data against the reference memory.
+4. Executed 100 randomized read/write transactions.
+5. Verified bidirectional tri-state bus release.
+6. Verified complete read and write address coverage.
+
+Results:
+Initial memory verification : PASS
+Randomized transactions     : PASS
+Data integrity              : PASS
+Tri-state bus verification  : PASS
+Read address coverage       : PASS
+Write address coverage      : PASS
+Reported errors             : 0
+
+Final simulation result:
+ALL RAM TESTS PASSED
